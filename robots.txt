@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://swiftcreations.co.ke/sitemap.xml

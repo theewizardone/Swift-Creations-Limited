@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Instant website quote | Swift Creations</title>
+<meta name="description" content="Choose your website type and extras to see the price in KSh immediately.">
+<link rel="canonical" href="https://swiftcreations.co.ke/quote.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Instant website quote | Swift Creations">
+<meta property="og:description" content="Choose your website type and extras to see the price in KSh immediately.">
+<meta property="og:url" content="https://swiftcreations.co.ke/quote.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='7' width='18' height='18' rx='3' transform='rotate(45 16 16)' fill='%23FFA02B'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Manrope:wght@400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="theme.js"></script>
+</head>
+<body>
+<nav class="bar"><div class="wrap bar-in">
+  <a class="brand" href="index.html"><img src="logo.png" width="274" height="161" alt="Swift Creations home"></a>
+  <div class="links"><details class="drop"><summary>Services</summary><div><a href="index.html#web-design">Web design</a><a href="index.html#web-development">Custom web development</a><a href="index.html#marketing">Digital marketing</a><a href="index.html#cloud">Cloud solutions</a><a href="index.html#services">All services</a></div></details><a href="index.html#pricing">Pricing</a><a href="index.html#care">Care plans</a><a href="index.html#faq">FAQ</a></div>
+  <div class="bar-end"><button class="theme" id="theme" type="button" aria-label="Switch light or dark mode">◐</button><a class="btn small" href="quote.html">Get a quote</a></div>
+</div></nav>
+<main class="wrap quote">
+  <h1>See your price</h1>
+  <p class="lead">It updates as you choose. No contact details needed to see it.</p>
+  <div class="quote-grid">
+    <form id="form">
+      <fieldset><legend>What do you need?</legend><label class="opt"><input type="radio" name="type" value="landing"><span>One-page website</span><em>KSh 15,000</em></label><label class="opt"><input type="radio" name="type" value="corporate"><span>Corporate site, up to 8 pages</span><em>KSh 35,000</em></label><label class="opt"><input type="radio" name="type" value="ecommerce"><span>Online store</span><em>from KSh 55,000</em></label><label class="opt"><input type="radio" name="type" value="webapp"><span>Custom web application</span><em>from KSh 90,000</em></label></fieldset>
+      <fieldset><legend>How fast?</legend><label class="opt"><input type="radio" name="speed" value="standard"><span>Standard timeline</span><em>included</em></label><label class="opt"><input type="radio" name="speed" value="express"><span>72-hour express (one-page and corporate only)</span><em>+ KSh 10,000</em></label></fieldset>
+      <fieldset><legend>Extras</legend><label class="opt"><input type="checkbox" name="extra" value="seo"><span>Advanced search optimisation</span><em>+ KSh 5,000</em></label><label class="opt"><input type="checkbox" name="extra" value="cms"><span>Edit your own content (CMS)</span><em>+ KSh 8,000</em></label></fieldset>
+      <fieldset><legend>Monthly care after your 90 days</legend><label class="opt"><input type="radio" name="care" value="none" checked><span>No care plan</span><em>KSh 0</em></label><label class="opt"><input type="radio" name="care" value="essential"><span>Essential care</span><em>KSh 2,500 a month</em></label><label class="opt"><input type="radio" name="care" value="growth"><span>Growth care</span><em>KSh 6,000 a month</em></label></fieldset>
+      <label class="field">Your name (optional)<input id="name" type="text" autocomplete="name"></label>
+    </form>
+    <aside class="summary" aria-live="polite">
+      <h2>Your quote</h2>
+      <ul id="lines"></ul>
+      <p class="total" id="total">KSh 0</p>
+      <p id="monthly"></p>
+      <p id="delivery"></p>
+      <a class="btn amber" id="send" target="_blank" rel="noopener" hidden>Send this quote on WhatsApp</a>
+      <button type="button" class="btn ghost" id="print" hidden>Print or save as PDF</button>
+      <p class="note">We confirm the final price in a free 15-minute consultation.</p>
+    </aside>
+  </div>
+</main>
+<script src="quote.js"></script>
+<details class="help"><summary>Need help?</summary><div>
+  <a href="https://wa.me/254798347975?text=Hi%2C%20I%20have%20a%20question%20about%20a%20website." target="_blank" rel="noopener">Chat on WhatsApp</a>
+  <a href="tel:+254798347975">Call us</a>
+  <a href="mailto:info@swiftcreations.com">Email us</a>
+  <a href="quote.html">Get a quote</a>
+</div></details>
+</body></html>

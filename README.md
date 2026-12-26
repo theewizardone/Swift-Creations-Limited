@@ -1,11 +1,12 @@
 # Swift Creations Website
 
-A static two-page site: the main marketing homepage and a connected instant quote calculator.
+A static site with a marketing homepage, instant quote calculator, and recommended tools page.
 
 ## What's in this folder
 
 - `index.html`: homepage (services, pricing, care plans, process, FAQ, contact)
 - `quote.html` and `quote.js`: instant quote calculator
+- `tools.html`: recommended tools page with affiliate links and disclosure (add new links here)
 - `brief.js`: project brief form on the homepage
 - `logo.png`: navigation bar logo
 - `styles.css`, `theme.js`: shared design and light/dark mode

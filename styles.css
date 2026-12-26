@@ -130,3 +130,7 @@ footer{padding-bottom:90px}
 .bar .drop>div a:hover{background:var(--tint);color:var(--text)}
 section,.rows div{scroll-margin-top:130px}
 @media(max-width:560px){.brand img{height:48px}}
+.disclose{margin:20px 0 0;max-width:40em;padding:14px 18px;border-left:4px solid var(--amber);background:var(--tint);border-radius:0 12px 12px 0;font-size:.95rem}
+.plan p+p{margin-top:12px}
+main>section.wrap{padding-top:56px;padding-bottom:88px}
+.plan>p:not(.price):not(.muted){font-size:.97rem;color:var(--muted)}

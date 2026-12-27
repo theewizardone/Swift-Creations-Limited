@@ -134,3 +134,4 @@ section,.rows div{scroll-margin-top:130px}
 .plan p+p{margin-top:12px}
 main>section.wrap{padding-top:56px;padding-bottom:88px}
 .plan>p:not(.price):not(.muted){font-size:.97rem;color:var(--muted)}
+.plans.recommendations{grid-template-columns:repeat(3,1fr);max-width:none}

@@ -1,5 +1,5 @@
-:root{--bg:#f5f7fc;--panel:#fff;--tint:#e9eef8;--text:#101a33;--muted:#4d5873;--line:#d5dcea;--navy:#101a33;--amber:#ffa02b;--accent:#0b6f89;--btn:#101a33;--btn-text:#fff}
-html[data-theme=dark]{--bg:#0b1122;--panel:#131c33;--tint:#0f172c;--text:#eef1f8;--muted:#a9b3ca;--line:#26324f;--navy:#172342;--accent:#62d0e6;--btn:#eef1f8;--btn-text:#101a33;color-scheme:dark}
+:root{--bg:#f5f7fc;--panel:#fff;--tint:#e9eef8;--text:#101a33;--muted:#4d5873;--line:#d5dcea;--navy:#101a33;--amber:#c9f36a;--accent:#177e89;--btn:#101a33;--btn-text:#fff}
+html[data-theme=dark]{--bg:#0b1122;--panel:#131c33;--tint:#0f172c;--text:#eef1f8;--muted:#a9b3ca;--line:#26324f;--navy:#172342;--amber:#c9f36a;--accent:#62d0c4;--btn:#eef1f8;--btn-text:#101a33;color-scheme:dark}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--text);font:400 17px/1.65 Manrope,system-ui,sans-serif}
@@ -19,6 +19,10 @@ section{padding:88px 0;scroll-margin-top:60px}
 .bar-in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:68px;flex-wrap:wrap}
 .logo{font-size:1.2rem;text-decoration:none;display:flex;align-items:center;gap:10px;white-space:nowrap}
 .logo i{width:11px;height:11px;background:var(--amber);border-radius:2px;transform:rotate(45deg)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap}
+.brand-mark{display:grid;place-items:center;width:40px;height:40px;border-radius:13px 13px 13px 4px;background:var(--amber);color:#101a33;font-size:1.2rem;font-weight:900}
+.brand-name{font-size:1.2rem;font-weight:800;letter-spacing:-.06em;color:#fff}
+.brand-name span{font-weight:500;color:var(--amber);margin-left:4px}
 .links{display:flex;gap:28px;font-size:.95rem}
 .links a{text-decoration:none;color:var(--muted)}
 .links a:hover{color:var(--text)}
@@ -31,6 +35,7 @@ section{padding:88px 0;scroll-margin-top:60px}
 .btn.ghost{background:transparent;border-color:#ffffff66;color:#fff}
 .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
 .hero{padding:96px 0}
+.eyebrow{color:var(--accent);font-size:.84rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px}
 .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:64px;align-items:center}
 .days{list-style:none;background:var(--navy);color:#fff;border-radius:200px 200px 20px 20px;padding:76px 36px 28px}
 .days li{border-top:1px solid #ffffff2e;padding:20px 0}
@@ -110,10 +115,9 @@ button.btn{font:700 1rem Manrope,system-ui,sans-serif;cursor:pointer}
 .summary button.btn.ghost{width:100%;margin-top:10px}
 footer{padding-bottom:90px}
 @media(max-width:560px){.brief{grid-template-columns:1fr}}
-@media print{.bar,.help,.quote form,.quote>h1,.quote>.lead,.summary .btn{display:none!important}.quote-grid{display:block}.summary{position:static;background:#fff;color:#000}.summary li,.summary p:not(.total){color:#000;border-color:#ccc}.total{color:#000}.summary::before{content:"Swift Creations | +254 798 347 975 | info@swiftcreations.co.ke";display:block;margin-bottom:16px}}
-.bar{background:#18163b;border-bottom:0;color:#fff}
+@media print{.bar,.help,.quote form,.quote>h1,.quote>.lead,.summary .btn{display:none!important}.quote-grid{display:block}.summary{position:static;background:#fff;color:#000}.summary li,.summary p:not(.total){color:#000;border-color:#ccc}.total{color:#000}.summary::before{content:"Swift Digital | +254 798 347 975 | info@swiftcreations.co.ke";display:block;margin-bottom:16px}}
+.bar{background:#101a33;border-bottom:0;color:#fff}
 .bar-in{min-height:80px}
-.brand img{display:block;height:56px;width:auto}
 .bar .links a,.drop summary{color:#d5d6e8}
 .bar .links a:hover,.drop summary:hover{color:#fff}
 .bar .theme{background:transparent;color:#fff;border-color:#ffffff4d}
@@ -129,7 +133,6 @@ footer{padding-bottom:90px}
 .bar .drop>div a{display:block;padding:10px 14px;border-radius:9px;color:var(--text)}
 .bar .drop>div a:hover{background:var(--tint);color:var(--text)}
 section,.rows div{scroll-margin-top:130px}
-@media(max-width:560px){.brand img{height:48px}}
 .disclose{margin:20px 0 0;max-width:40em;padding:14px 18px;border-left:4px solid var(--amber);background:var(--tint);border-radius:0 12px 12px 0;font-size:.95rem}
 .plan p+p{margin-top:12px}
 main>section.wrap{padding-top:56px;padding-bottom:88px}

@@ -1,5 +1,5 @@
 // Prices live here. Keep them in step with the cards in index.html and the labels in quote.html.
-const TYPES={landing:['One-page website',15000],corporate:['Corporate site',35000],ecommerce:['Online store',55000],webapp:['Custom web application',90000]};
+const TYPES={landing:['Launch website',15000],corporate:['Growth website',35000],ecommerce:['Online store',55000],webapp:['Custom web application',90000]};
 const EXTRAS={seo:['Advanced search optimisation',5000],cms:['Content editing (CMS)',8000]};
 const EXPRESS=10000;
 const CARE={essential:['Essential care',2500],growth:['Growth care',6000]};
@@ -54,3 +54,4 @@ if(!form.elements.speed.value) pick('speed','standard').checked=true;
 form.addEventListener('input',update);
 form.addEventListener('submit',e=>e.preventDefault());
 $('print').addEventListener('click',()=>print());
+update();

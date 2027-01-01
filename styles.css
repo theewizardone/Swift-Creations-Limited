@@ -110,7 +110,7 @@ button.btn{font:700 1rem Manrope,system-ui,sans-serif;cursor:pointer}
 .summary button.btn.ghost{width:100%;margin-top:10px}
 footer{padding-bottom:90px}
 @media(max-width:560px){.brief{grid-template-columns:1fr}}
-@media print{.bar,.help,.quote form,.quote>h1,.quote>.lead,.summary .btn{display:none!important}.quote-grid{display:block}.summary{position:static;background:#fff;color:#000}.summary li,.summary p:not(.total){color:#000;border-color:#ccc}.total{color:#000}.summary::before{content:"Swift Creations | +254 798 347 975 | info@swiftcreations.com";display:block;margin-bottom:16px}}
+@media print{.bar,.help,.quote form,.quote>h1,.quote>.lead,.summary .btn{display:none!important}.quote-grid{display:block}.summary{position:static;background:#fff;color:#000}.summary li,.summary p:not(.total){color:#000;border-color:#ccc}.total{color:#000}.summary::before{content:"Swift Creations | +254 798 347 975 | info@swiftcreations.co.ke";display:block;margin-bottom:16px}}
 .bar{background:#18163b;border-bottom:0;color:#fff}
 .bar-in{min-height:80px}
 .brand img{display:block;height:56px;width:auto}

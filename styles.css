@@ -20,9 +20,9 @@ section{padding:88px 0;scroll-margin-top:60px}
 .logo{font-size:1.2rem;text-decoration:none;display:flex;align-items:center;gap:10px;white-space:nowrap}
 .logo i{width:11px;height:11px;background:var(--amber);border-radius:2px;transform:rotate(45deg)}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap}
-.brand-mark{position:relative;display:block;width:40px;height:40px;overflow:hidden;border-radius:9px;background:#fff}
-.brand-mark img{position:absolute;top:-24px;left:-47px;width:133px;height:133px;max-width:none}
-.brand-name{font-size:1.2rem;font-weight:800;letter-spacing:-.06em;color:#fff}
+.brand-mark{position:relative;display:block;width:70px;height:40px;overflow:hidden;border-radius:9px;background:#fff}
+.brand-mark img{position:absolute;top:-23px;left:-18px;width:105px;height:105px;max-width:none}
+.brand-name{font-size:1.2rem;font-weight:800;letter-spacing:-.06em;color:var(--text)}
 .brand-name span{font-weight:500;color:var(--amber);margin-left:4px}
 .links{display:flex;gap:28px;font-size:.95rem}
 .links a{text-decoration:none;color:var(--muted)}
@@ -119,13 +119,13 @@ button.btn{font:700 1rem Manrope,system-ui,sans-serif;cursor:pointer}
 footer{padding-bottom:90px}
 @media(max-width:560px){.brief{grid-template-columns:1fr}}
 @media print{.bar,.help,.quote form,.quote>h1,.quote>.lead,.summary .btn{display:none!important}.quote-grid{display:block}.summary{position:static;background:#fff;color:#000}.summary li,.summary p:not(.total){color:#000;border-color:#ccc}.total{color:#000}.summary::before{content:"Swift Digital | +254 798 347 975 | info@swiftcreations.co.ke";display:block;margin-bottom:16px}}
-.bar{background:#101a33;border-bottom:0;color:#fff}
+.bar{background:var(--panel);border-bottom:1px solid var(--line);color:var(--text)}
 .bar-in{min-height:80px}
-.bar .links a,.drop summary{color:#d5d6e8}
-.bar .links a:hover,.drop summary:hover{color:#fff}
-.bar .theme{background:transparent;color:#fff;border-color:#ffffff4d}
+.bar .links a,.drop summary{color:var(--muted)}
+.bar .links a:hover,.drop summary:hover{color:var(--text)}
+.bar .theme{background:var(--panel);color:var(--text);border-color:var(--line)}
 .bar .btn{background:var(--amber);border-color:var(--amber);color:#101a33}
-.bar :focus-visible{outline-color:#ffa02b}
+.bar :focus-visible{outline-color:var(--accent)}
 .links{align-items:center}
 .drop{position:relative;padding:0;border:0}
 .drop summary{list-style:none;font-weight:400}

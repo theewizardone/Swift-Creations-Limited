@@ -1,5 +1,5 @@
-:root{--bg:#f5f7fc;--panel:#fff;--tint:#e9eef8;--text:#101a33;--muted:#4d5873;--line:#d5dcea;--navy:#101a33;--amber:#c9f36a;--accent:#177e89;--btn:#101a33;--btn-text:#fff}
-html[data-theme=dark]{--bg:#0b1122;--panel:#131c33;--tint:#0f172c;--text:#eef1f8;--muted:#a9b3ca;--line:#26324f;--navy:#172342;--amber:#c9f36a;--accent:#62d0c4;--btn:#eef1f8;--btn-text:#101a33;color-scheme:dark}
+:root{--bg:#f5f7fc;--panel:#fff;--tint:#e9eef8;--text:#101a33;--muted:#4d5873;--line:#d5dcea;--navy:#101a33;--amber:#ff6b3d;--accent:#177e89;--btn:#101a33;--btn-text:#fff}
+html[data-theme=dark]{--bg:#0b1122;--panel:#131c33;--tint:#0f172c;--text:#eef1f8;--muted:#a9b3ca;--line:#26324f;--navy:#172342;--amber:#ff6b3d;--accent:#62d0c4;--btn:#eef1f8;--btn-text:#101a33;color-scheme:dark}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--text);font:400 17px/1.65 Manrope,system-ui,sans-serif}
@@ -20,7 +20,8 @@ section{padding:88px 0;scroll-margin-top:60px}
 .logo{font-size:1.2rem;text-decoration:none;display:flex;align-items:center;gap:10px;white-space:nowrap}
 .logo i{width:11px;height:11px;background:var(--amber);border-radius:2px;transform:rotate(45deg)}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap}
-.brand-mark{display:grid;place-items:center;width:40px;height:40px;border-radius:13px 13px 13px 4px;background:var(--amber);color:#101a33;font-size:1.2rem;font-weight:900}
+.brand-mark{position:relative;display:block;width:40px;height:40px;overflow:hidden;border-radius:9px;background:#fff}
+.brand-mark img{position:absolute;top:-24px;left:-47px;width:133px;height:133px;max-width:none}
 .brand-name{font-size:1.2rem;font-weight:800;letter-spacing:-.06em;color:#fff}
 .brand-name span{font-weight:500;color:var(--amber);margin-left:4px}
 .links{display:flex;gap:28px;font-size:.95rem}
@@ -61,6 +62,8 @@ summary{cursor:pointer;font-weight:700}
 details p{color:var(--muted);margin-top:10px}
 .band{background:var(--navy);color:#fff;border-radius:28px;padding:64px 40px}
 .band p{color:#cdd5e8;margin-top:14px}
+.contact-meta{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:24px;color:#cdd5e8;font-size:.95rem;font-style:normal}
+.contact-meta a{color:inherit;text-underline-offset:4px}
 footer{border-top:1px solid var(--line);padding:32px 0;font-size:.9rem;color:var(--muted)}
 .foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .quote{padding-top:56px;padding-bottom:88px}
